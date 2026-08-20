@@ -1,6 +1,5 @@
-فایل را دانلود کنید و در ترمینال با
-npm run dev 
-برنامه را اجرا کنید
+لینک وبسایت https://parhammolaei.github.io/product-catalog است
+یا به صورت لوکال آن را دانلود کنید و با npm run dev برنامه را اجرا کنید
 
 در این پروژه از این کنابحانه ها استفاده شده:
 Vite, TailwindCSS, React Router DOM
